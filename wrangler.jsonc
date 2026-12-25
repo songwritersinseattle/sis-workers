@@ -1,0 +1,17 @@
+{
+  "name": "sis-list-forward",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-04-17",
+  "send_email": [{ "name": "SEND_EMAIL" }],
+  "kv_namespaces": [
+    {
+      "binding": "FORWARD_LISTS",
+      // The email_forward_lists_namespace_id output in sis-infra.
+      "id": "fa46872d4c594e4ab9cbe04cdd8ab24d",
+    },
+  ],
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+  },
+}
